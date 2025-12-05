@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Secret Santa – December 12 🎅✨</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    :root {
+      --bg: #fff7f0;
+      --card: #ffffff;
+      --accent: #e63946;
+      --accent-soft: #ffe5ea;
+      --text: #222222;
+      --muted: #666666;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: radial-gradient(circle at top, #ffe0e0 0, #fff7f0 35%, #ffffff 100%);
+      color: var(--text);
+      display: flex;
+      justify-content: center;
+      padding: 24px 12px;
+    }
+
+    .wrapper {
+      width: 100%;
+      max-width: 560px;
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: 24px;
+      padding: 28px 22px 26px;
+      box-shadow: 0 18px 45px rgba(0, 0, 0, 0.06);
+      border: 1px solid rgba(230, 57, 70, 0.08);
+      backdrop-filter: blur(6px);
+    }
+
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-weight: 600;
+      margin-bottom: 14px;
+    }
+
+    .title {
+      font-size: 28px;
+      line-height: 1.2;
+      margin: 0 0 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .subtitle {
+      margin: 0 0 18px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .pill {
+      padding: 10px 12px;
+      border-radius: 16px;
+      background: #faf4ff;
+      border: 1px dashed rgba(0, 0, 0, 0.04);
+      font-size: 13px;
+    }
+
+    .pill-label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+
+    .pill-main {
+      font-weight: 600;
+    }
+
+    h3 {
+      margin: 18px 0 8px;
+      font-size: 16px;
+    }
+
+    ul {
+      margin: 0 0 12px 18px;
+      padding: 0;
+      font-size: 14px;
+    }
+
+    li + li {
+      margin-top: 4px;
+    }
+
+    .note {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+
+    .cta {
+      margin-top: 6px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 8px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 18px;
+      border-radius: 999px;
+      border: none;
+      background: linear-gradient(135deg, #ff7b7b, #ffb347);
+      color: white;
+      font-weight: 600;
+      font-size: 14px;
+      text-decoration: none;
+      cursor: pointer;
+      box-shadow: 0 10px 25px rgba(255, 123, 123, 0.35);
+      transition: transform 0.12s ease, box-shadow 0.12s ease, filter 0.12s ease;
+    }
+
+    .btn span {
+      margin-left: 6px;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 12px 30px rgba(255, 123, 123, 0.45);
+      filter: brightness(1.03);
+    }
+
+    .btn:active {
+      transform: translateY(0);
+      box-shadow: 0 6px 18px rgba(255, 123, 123, 0.3);
+    }
+
+    .tiny {
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    .footer {
+      margin-top: 12px;
+      font-size: 12px;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    .divider {
+      border: none;
+      border-top: 1px dashed rgba(0, 0, 0, 0.06);
+      margin: 16px 0 12px;
+    }
+
+    @media (max-width: 480px) {
+      .card {
+        padding: 22px 18px 20px;
+        border-radius: 18px;
+      }
+      .title {
+        font-size: 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+    <div class="card">
+      <div class="tag">🎁 Secret Santa 2024</div>
+
+      <h1 class="title">
+        Secret Santa Party
+        <span>🎅✨</span>
+      </h1>
+      <p class="subtitle">
+        We’re doing a cozy Secret Santa gift exchange with our group of ten. Here are all the details in one place so
+        you don’t have to scroll the chat 🥹
+      </p>
+
+      <div class="info-grid">
+        <div class="pill">
+          <div class="pill-label">Date</div>
+          <div class="pill-main">December 12</div>
+        </div>
+        <div class="pill">
+          <div class="pill-label">Budget</div>
+          <div class="pill-main">$35</div>
+          <div class="tiny">Cute & thoughtful, not stressful 💸</div>
+        </div>
+        <div class="pill">
+          <div class="pill-label">Group Size</div>
+          <div class="pill-main">10 people</div>
+        </div>
+      </div>
+
+      <h3>How it works 👀</h3>
+      <ul>
+        <li>We’ll use an online randomizer to draw names.</li>
+        <li>Please keep your person a <b>secret</b> 🤫.</li>
+        <li>Bring your wrapped gift on <b>12/12</b>!</li>
+      </ul>
+
+      <p class="note">
+        The budget is set at <b>$35</b> so everyone can get something fun and nice without feeling pressured.  
+        If you’d prefer a little higher or lower, just say so in the group chat — we’re flexible 💕
+      </p>
+
+      <hr class="divider" />
+
+      <div class="cta">
+        <!-- TODO: change the mailto email to your own if you want this button to actually send "I'm in" -->
+        <a
+          class="btn"
+          href="mailto:youremail@example.com?subject=Secret%20Santa%20-%20I%27m%20in!&body=Hi!%20Confirming%20I%27m%20in%20for%20Secret%20Santa%20on%20Dec%2012%20(%2435%20budget)."
+        >
+          I’m in! <span>✅</span>
+        </a>
+        <div class="tiny">
+          Or just drop a ✅ in the group chat to join.  
+          You’ll get your person once names are drawn 🎄
+        </div>
+      </div>
+
+      <div class="footer">
+        P.S. Have a theme idea (cozy, silly, handmade, etc.) or budget tweak?  
+        Share it in the chat – we’re all ears 🧣🕯️
+      </div>
+    </div>
+  </div>
+</body>
+</html>
